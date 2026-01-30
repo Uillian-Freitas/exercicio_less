@@ -1,0 +1,20 @@
+{
+  "name": "less",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "less": "lessc src/styles/main.less dist/styles/main.css",
+    "watch": "less-watch-compiler src/styles dist/styles main.less",
+
+
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "less": "^4.5.1"
+  }
+}
